@@ -1,12 +1,51 @@
-<!DOCTYPE html>
-  <html>
-    <head>
-      <title>Guess The Number</title>
-    </head>
-    <body>
-      <h1>Hello</h1>
-      
-      <script src="src/main.js"></script>
-    </body>
-  </html>
-</DOCTYPE>
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+
+  <body class="m-5 font-retro bg-stone-900 text-amber-50">
+    <header class="relative">
+      <section class="flex justify-between mb-10 relative">
+        <button class="font-light border bg-amber-50 text-stone-900 px-5 py-1">
+          Again!
+        </button>
+        <p>(Between 1 and 20)</p>
+      </section>
+
+      <section>
+        <h1 class="text-center text-3xl mb-10">Guess My Number!</h1>
+        <p
+          class="absolute font-extrabold bg-amber-50 text-stone-900 w-25 p-3 text-center left-3/6 translate-x-[-50%] translate-y-[50%]"
+        >
+          ?
+        </p>
+      </section>
+    </header>
+
+    <main class="mt-80 flex justify-around">
+      <section class="left-0 flex flex-col items-center">
+        <input
+          type="number"
+          class="font-extralight bg-amber-50 w-30 mb-5 text-stone-900 px-3 py-2 text-center"
+        />
+        <button class="border bg-amber-50 text-stone-900 px-5 py-1">
+          Check!
+        </button>
+      </section>
+      <section class="right-0">
+        <p class="mb-10">Start guessing...</p>
+        <p>💯Score: 20</p>
+        <p>🏅Highscore: 0</p>
+      </section>
+    </main>
+
+    <script src="src/main.js"></script>
+  </body>
+</html>
