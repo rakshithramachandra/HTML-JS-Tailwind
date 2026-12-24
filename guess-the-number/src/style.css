@@ -1,4 +1,4 @@
-@import 'tailwindCSS';
+@import 'tailwindcss';
 
 @theme {
   --font-retro: 'Press Start 2P', cursive;

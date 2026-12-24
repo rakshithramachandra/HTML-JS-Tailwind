@@ -10,39 +10,49 @@
     <link rel="stylesheet" href="src/style.css" />
   </head>
 
-  <body class="m-5 font-retro bg-stone-900 text-amber-50">
-    <header class="relative">
+  <body class="h-screen p-5 font-retro bg-stone-900 text-amber-50">
+    <header>
       <section class="flex justify-between mb-10 relative">
-        <button class="font-light border bg-amber-50 text-stone-900 px-5 py-1">
-          Again!
+        <button
+          id="play-again"
+          class="font-light border bg-amber-50 text-stone-900 px-5 py-1 rounded-full cursor-pointer"
+        >
+          Play again!
         </button>
         <p>(Between 1 and 20)</p>
       </section>
-
-      <section>
-        <h1 class="text-center text-3xl mb-10">Guess My Number!</h1>
+      <h1 class="text-cyan-500 text-center text-3xl mb-10">
+        Guess The Number!
+      </h1>
+      <section class="relative flex items-center mt-20">
+        <div class="absolute left-0 w-full h-1 bg-amber-50"></div>
         <p
-          class="absolute font-extrabold bg-amber-50 text-stone-900 w-25 p-3 text-center left-3/6 translate-x-[-50%] translate-y-[50%]"
+          id="end-score"
+          class="absolute left-1/2 -translate-x-1/2 font-extrabold bg-amber-50 text-stone-900 w-25 p-3 text-center"
         >
           ?
         </p>
       </section>
     </header>
 
-    <main class="mt-80 flex justify-around">
+    <main class="mt-30 flex flex-COL items-center justify-around">
       <section class="left-0 flex flex-col items-center">
         <input
+          id="guess"
           type="number"
-          class="font-extralight bg-amber-50 w-30 mb-5 text-stone-900 px-3 py-2 text-center"
+          class="font-extralight bg-amber-50 w-50 mb-5 text-stone-900 px-3 py-2 text-center"
         />
-        <button class="border bg-amber-50 text-stone-900 px-5 py-1">
+        <button
+          id="check"
+          class="border bg-amber-50 text-stone-900 px-5 py-2 rounded-full cursor-pointer"
+        >
           Check!
         </button>
       </section>
       <section class="right-0">
-        <p class="mb-10">Start guessing...</p>
-        <p>💯Score: 20</p>
-        <p>🏅Highscore: 0</p>
+        <p id="message" class="mb-10">Start guessing...</p>
+        <p>💯Score: <span id="score">20</span></p>
+        <p>🏅Highscore: <span id="high-score">0</span></p>
       </section>
     </main>
 
